@@ -236,7 +236,7 @@ src/
 
 ## Known Limitations
 
-These require changes to pi core (see [implementation path note](obsidian://open?vault=Notebook&file=Resources%2Fdevelopment%2Fai-integration%2Fcoding-agents%2Fpi-cli%2FTau%20Extension%20%E2%80%94%20Unsolved%20UX%20Gaps%20and%20pi-mono%20Implementation%20Path)):
+These require changes to pi core:
 
 1. **Agent doesn't keep running in background** — tool calls are blocked, the loop pauses. True background execution needs an `AgentLoopHandle` API in pi core.
 2. **No click handlers on pill bar** — `setWidget()` renders static text. No way to register click callbacks.
